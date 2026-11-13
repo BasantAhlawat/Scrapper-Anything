@@ -1,0 +1,806 @@
+{
+  "status": "stopped_no_next_control_verify_last_page",
+  "count": 50,
+  "records": [
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Soylent\nsoylent.com",
+        "Platform": "Shopify",
+        "Location": "Los Angeles, California\nUnited States",
+        "Revenue/mo": "$1.7M",
+        "Visits/mo": "415K",
+        "Employees": "16",
+        "Rank": "#365",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Nuun Hydration\nnuunlife.com",
+        "Platform": "Shopify",
+        "Location": "Seattle, Washington\nUnited States",
+        "Revenue/mo": "$1.7M",
+        "Visits/mo": "352K",
+        "Employees": "39",
+        "Rank": "#853",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Moon Juice\nmoonjuice.com",
+        "Platform": "Shopify",
+        "Location": "Los Angeles, California\nUnited States",
+        "Revenue/mo": "$1.8M",
+        "Visits/mo": "441K",
+        "Employees": "82",
+        "Rank": "#902",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Clove\ngoclove.com",
+        "Platform": "Shopify",
+        "Location": "Philadelphia, Pennsylvania\nUnited States",
+        "Revenue/mo": "$1.6M",
+        "Visits/mo": "411K",
+        "Employees": "75",
+        "Rank": "#952",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "DripDrop\ndripdrop.com",
+        "Platform": "Shopify",
+        "Location": "San Francisco, California\nUnited States",
+        "Revenue/mo": "$1.8M",
+        "Visits/mo": "383K",
+        "Employees": "73",
+        "Rank": "#985",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "AANMC\naanmc.org",
+        "Platform": "WooCommerce",
+        "Location": "Washington, District of Columbia\nUnited States",
+        "Revenue/mo": "$1.5M",
+        "Visits/mo": "307K",
+        "Employees": "4",
+        "Rank": "#1161",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "1UP Nutrition\n1upnutrition.com",
+        "Platform": "Shopify",
+        "Location": "Miami, Florida\nUnited States",
+        "Revenue/mo": "$1.7M",
+        "Visits/mo": "414K",
+        "Employees": "13",
+        "Rank": "#1243",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Mito Red Light\nmitoredlight.com",
+        "Platform": "Shopify",
+        "Location": "Scottsdale, Arizona\nUnited States",
+        "Revenue/mo": "$1.3M",
+        "Visits/mo": "278K",
+        "Employees": "13",
+        "Rank": "#1250",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Promix Nutrition\npromixnutrition.com",
+        "Platform": "Shopify",
+        "Location": "Gainesville, Florida\nUnited States",
+        "Revenue/mo": "$1.8M",
+        "Visits/mo": "460K",
+        "Employees": "19",
+        "Rank": "#1286",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "COOLA\ncoola.com",
+        "Platform": "Shopify",
+        "Location": "Carlsbad, California\nUnited States",
+        "Revenue/mo": "$1.6M",
+        "Visits/mo": "333K",
+        "Employees": "94",
+        "Rank": "#1499",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Wholefully\nwholefully.com",
+        "Platform": "WooCommerce",
+        "Location": "Indiana\nUnited States",
+        "Revenue/mo": "$1.7M",
+        "Visits/mo": "430K",
+        "Employees": "1",
+        "Rank": "#1892",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Theralogix\ntheralogix.com",
+        "Platform": "Shopify",
+        "Location": "Rockville, Maryland\nUnited States",
+        "Revenue/mo": "$1.5M",
+        "Visits/mo": "319K",
+        "Employees": "55",
+        "Rank": "#2065",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "BodyHealth.com LLC\nbodyhealth.com",
+        "Platform": "Shopify",
+        "Location": "Dunedin, Florida\nUnited States",
+        "Revenue/mo": "$1.9M",
+        "Visits/mo": "393K",
+        "Employees": "63",
+        "Rank": "#2104",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Area 52\narea52.com",
+        "Platform": "WooCommerce",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$1.3M",
+        "Visits/mo": "262K",
+        "Employees": "6",
+        "Rank": "#2112",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Association of Professional Piercers\nsafepiercing.org",
+        "Platform": "WooCommerce",
+        "Location": "Lawrence, Kansas\nUnited States",
+        "Revenue/mo": "$1.6M",
+        "Visits/mo": "409K",
+        "Employees": "19",
+        "Rank": "#2126",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "LifeVac\nlifevac.net",
+        "Platform": "Shopify",
+        "Location": "Nesconset, New York\nUnited States",
+        "Revenue/mo": "$1.6M",
+        "Visits/mo": "407K",
+        "Employees": "21",
+        "Rank": "#2208",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Lofta\nlofta.com",
+        "Platform": "Shopify",
+        "Location": "San Diego, California\nUnited States",
+        "Revenue/mo": "$1.8M",
+        "Visits/mo": "365K",
+        "Employees": "31",
+        "Rank": "#2248",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Steel Supplements\nsteelsupplements.com",
+        "Platform": "Shopify",
+        "Location": "Sarasota, Florida\nUnited States",
+        "Revenue/mo": "$1.4M",
+        "Visits/mo": "294K",
+        "Employees": "24",
+        "Rank": "#2292",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "ARMRA Colostrum\narmra.com",
+        "Platform": "Shopify",
+        "Location": "Miami, Florida\nUnited States",
+        "Revenue/mo": "$1.6M",
+        "Visits/mo": "336K",
+        "Employees": "169",
+        "Rank": "#2307",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "immi\nimmieats.com",
+        "Platform": "Shopify",
+        "Location": "San Francisco, California\nUnited States",
+        "Revenue/mo": "$1.4M",
+        "Visits/mo": "293K",
+        "Employees": "36",
+        "Rank": "#2359",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Hyland's\nhylands.com",
+        "Platform": "Shopify",
+        "Location": "Los Angeles, California\nUnited States",
+        "Revenue/mo": "$1.3M",
+        "Visits/mo": "277K",
+        "Employees": "187",
+        "Rank": "#2412",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Sunmed CBD\ngetsunmed.com",
+        "Platform": "Shopify",
+        "Location": "Palmetto, Florida\nUnited States",
+        "Revenue/mo": "$1.4M",
+        "Visits/mo": "284K",
+        "Employees": "220",
+        "Rank": "#2571",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Beekeeper's Naturals\nwww.beekeepersnaturals.com",
+        "Platform": "Shopify",
+        "Location": "Walnut, California\nUnited States",
+        "Revenue/mo": "$1.2M",
+        "Visits/mo": "246K",
+        "Employees": "72",
+        "Rank": "#2680",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Cycling Frog\ncyclingfrog.com",
+        "Platform": "Shopify",
+        "Location": "Portland, Oregon\nUnited States",
+        "Revenue/mo": "$1.2M",
+        "Visits/mo": "249K",
+        "Employees": "31",
+        "Rank": "#2745",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "10X Health System\n10xhealthsystem.com",
+        "Platform": "WooCommerce",
+        "Location": "-",
+        "Revenue/mo": "$1.1M",
+        "Visits/mo": "237K",
+        "Employees": "172",
+        "Rank": "#2754",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "coopercomplete.com\ncoopercomplete.com",
+        "Platform": "WooCommerce",
+        "Location": "Dallas, Texas\nUnited States",
+        "Revenue/mo": "$1.1M",
+        "Visits/mo": "226K",
+        "Employees": "3",
+        "Rank": "#3022",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Jarrow Formulas\njarrow.com",
+        "Platform": "Shopify",
+        "Location": "Los Angeles, California\nUnited States",
+        "Revenue/mo": "$1.3M",
+        "Visits/mo": "271K",
+        "Employees": "7",
+        "Rank": "#3059",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Alpha Lion\nwww.alphalion.com",
+        "Platform": "Shopify",
+        "Location": "Miami, Florida\nUnited States",
+        "Revenue/mo": "$1.1M",
+        "Visits/mo": "230K",
+        "Employees": "57",
+        "Rank": "#3150",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Honey Stinger\nhoneystinger.com",
+        "Platform": "Shopify",
+        "Location": "Steamboat Springs, Colorado\nUnited States",
+        "Revenue/mo": "$1.3M",
+        "Visits/mo": "264K",
+        "Employees": "81",
+        "Rank": "#3174",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Wellbeing Nutrition India\nwellbeingnutrition.com",
+        "Platform": "Shopify",
+        "Location": "Mumbai, Maharashtra\nIndia",
+        "Revenue/mo": "$1.4M",
+        "Visits/mo": "291K",
+        "Employees": "148",
+        "Rank": "#3203",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Zevia\nzevia.com",
+        "Platform": "Shopify",
+        "Location": "Los Angeles, California\nUnited States",
+        "Revenue/mo": "$1.5M",
+        "Visits/mo": "320K",
+        "Employees": "168",
+        "Rank": "#3693",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Global Healing\nglobalhealing.com",
+        "Platform": "Shopify",
+        "Location": "Houston, Texas\nUnited States",
+        "Revenue/mo": "$1.1M",
+        "Visits/mo": "222K",
+        "Employees": "97",
+        "Rank": "#3796",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "GoMacro\ngomacro.com",
+        "Platform": "Shopify",
+        "Location": "Viola, Wisconsin\nUnited States",
+        "Revenue/mo": "$1.2M",
+        "Visits/mo": "255K",
+        "Employees": "114",
+        "Rank": "#3825",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "MTN OPS\nmtnops.com",
+        "Platform": "Shopify",
+        "Location": "Fruit Heights, Utah\nUnited States",
+        "Revenue/mo": "$981K",
+        "Visits/mo": "204K",
+        "Employees": "58",
+        "Rank": "#4052",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Instant Hydration\ninstanthydration.com",
+        "Platform": "Shopify",
+        "Location": "Austin, Texas\nUnited States",
+        "Revenue/mo": "$1.2M",
+        "Visits/mo": "245K",
+        "Employees": "22",
+        "Rank": "#4409",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Stephanie Kay Nutrition\nkaynutrition.com",
+        "Platform": "WooCommerce",
+        "Location": "-\nCanada",
+        "Revenue/mo": "$1.5M",
+        "Visits/mo": "319K",
+        "Employees": "3",
+        "Rank": "#4678",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Ora Organic\nora.organic",
+        "Platform": "Shopify",
+        "Location": "San Diego, California\nUnited States",
+        "Revenue/mo": "$513K",
+        "Visits/mo": "107K",
+        "Employees": "24",
+        "Rank": "#4726",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Oobli\noobli.com",
+        "Platform": "Shopify",
+        "Location": "Davis, California\nUnited States",
+        "Revenue/mo": "$1.1M",
+        "Visits/mo": "234K",
+        "Employees": "43",
+        "Rank": "#4766",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "BrickHouse Nutrition\nbrickhousenutrition.com",
+        "Platform": "Shopify",
+        "Location": "Hurst, Texas\nUnited States",
+        "Revenue/mo": "$631K",
+        "Visits/mo": "131K",
+        "Employees": "3",
+        "Rank": "#4791",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "SmartyPants Vitamins\nwww.smartypantsvitamins.com",
+        "Platform": "Shopify",
+        "Location": "El Segundo, California\nUnited States",
+        "Revenue/mo": "$1.9M",
+        "Visits/mo": "385K",
+        "Employees": "84",
+        "Rank": "#5012",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Neurogan CBD\nneurogan.com",
+        "Platform": "Shopify",
+        "Location": "San Diego, California\nUnited States",
+        "Revenue/mo": "$858K",
+        "Visits/mo": "178K",
+        "Employees": "24",
+        "Rank": "#5100",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "American Association of Kidney Patients\naakp.org",
+        "Platform": "WooCommerce",
+        "Location": "Tampa, Florida\nUnited States",
+        "Revenue/mo": "$512K",
+        "Visits/mo": "106K",
+        "Employees": "13",
+        "Rank": "#5105",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Medterra\nmedterracbd.com",
+        "Platform": "Shopify",
+        "Location": "Irvine, California\nUnited States",
+        "Revenue/mo": "$1.1M",
+        "Visits/mo": "219K",
+        "Employees": "90",
+        "Rank": "#5230",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Microbiome Health Tests\nwww.viome.com",
+        "Platform": "Shopify",
+        "Location": "Bellevue, Washington\nUnited States",
+        "Revenue/mo": "$825K",
+        "Visits/mo": "171K",
+        "Employees": "144",
+        "Rank": "#5264",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Trace Minerals\nwww.traceminerals.com",
+        "Platform": "Shopify",
+        "Location": "Ogden, Utah\nUnited States",
+        "Revenue/mo": "$1.3M",
+        "Visits/mo": "269K",
+        "Employees": "121",
+        "Rank": "#5300",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "GU Energy Labs\nguenergy.com",
+        "Platform": "Shopify",
+        "Location": "Berkeley, California\nUnited States",
+        "Revenue/mo": "$1.3M",
+        "Visits/mo": "273K",
+        "Employees": "106",
+        "Rank": "#5327",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Prolon Life\nprolonlife.com",
+        "Platform": "Shopify",
+        "Location": "Plano, Texas\nUnited States",
+        "Revenue/mo": "$946K",
+        "Visits/mo": "196K",
+        "Employees": "4",
+        "Rank": "#5409",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Sports Research\nwww.sportsresearch.com",
+        "Platform": "Shopify",
+        "Location": "Los Angeles, California\nUnited States",
+        "Revenue/mo": "$1.9M",
+        "Visits/mo": "390K",
+        "Employees": "108",
+        "Rank": "#5637",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Ideal Nutrition\nidealnutritionnow.com",
+        "Platform": "Shopify",
+        "Location": "West Palm Beach, Florida\nUnited States",
+        "Revenue/mo": "$1.1M",
+        "Visits/mo": "223K",
+        "Employees": "76",
+        "Rank": "#5661",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "justcbdstore.com\njustcbdstore.com",
+        "Platform": "Shopify",
+        "Location": "Winston-Salem, North Carolina\nUnited States",
+        "Revenue/mo": "$751K",
+        "Visits/mo": "156K",
+        "Employees": "30",
+        "Rank": "#5717",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    }
+  ]
+}

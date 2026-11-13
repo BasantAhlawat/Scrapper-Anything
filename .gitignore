@@ -1,0 +1,6 @@
+.browser-profile/
+__pycache__/
+.venv/
+*_leads.csv
+*_leads.json
+*.tmp

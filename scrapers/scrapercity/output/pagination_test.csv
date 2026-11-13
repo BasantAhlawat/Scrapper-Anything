@@ -1,0 +1,417 @@
+﻿column_1,Store,Platform,Location,Revenue/mo,Visits/mo,Employees,Rank,Contact,_source_url,_page,_links
+,"€
+0",'-21%,"und, €
+E-Mountainbikes",'-,'-,'-,#0,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Amazon
+www.amazon.com",Custom Cart,"Seattle, Washington
+United States",$12.8B,3181.1M,905K,#1,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Apple
+www.apple.com",Custom Cart,"Cupertino, California
+United States",$4.8B,1201.4M,263K,#2,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Walmart
+www.walmart.com",Custom Cart,"Bentonville, Arkansas
+United States",$2.5B,620.4M,312K,#3,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"The Home Depot
+www.homedepot.com",Custom Cart,"Atlanta, Georgia
+United States",$2.3B,583.4M,126K,#4,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"eBay
+www.ebay.com",Custom Cart,"San Jose, California
+United States",$1.8B,446.1M,22K,#5,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Microsoft
+www.microsoft.com",Custom Cart,"Redmond, Washington
+United States",$2.2B,542.5M,440K,#6,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Target
+www.target.com",Custom Cart,"Minneapolis, Minnesota
+United States",$1.5B,379.1M,167K,#7,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Lowe’s Improvement
+www.lowes.com",Custom Cart,"'-
+United States",$1.2B,297.2M,121K,#8,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"to Costco Wholesale
+www.costco.com",HCL Commerce,'-,$1.2B,286.9M,68K,#9,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Best Buy
+www.bestbuy.com",Custom Cart,"Richfield, Minnesota
+United States",$984.1M,245.3M,60K,#10,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Walgreens
+www.walgreens.com",Custom Cart,"Deerfield, Illinois
+United States",$941.4M,234.7M,87K,#11,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"CVS
+www.cvs.com",Custom Cart,"Woonsocket, Rhode Island
+United States",$904.1M,225.4M,103K,#12,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Expedia Travel
+www.expedia.com",Custom Cart,'-,$879.9M,219.4M,82,#13,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"IKEA
+www.ikea.com",Custom Cart,"Delft, South Holland
+Netherlands",$827.9M,206.4M,106K,#14,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Nike. Just Do It
+www.nike.com",Custom Cart,"'-
+Canada",$786.0M,195.9M,74K,#15,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Eight Sleep
+www.eightsleep.com",Custom Cart,"New York, New York
+United States",$782.6M,195.1M,166,#16,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"NHL.com
+www.nhl.com",Custom Cart,"'-
+Canada",$553.8M,138.0M,2K,#17,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"PlayStation® Official Site
+www.playstation.com",Custom Cart,"San Mateo, California
+United States",$540.5M,134.7M,537,#18,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Mobile® Official Site
+www.t-mobile.com",Custom Cart,'-,$539.5M,134.5M,73K,#19,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Getty Images
+www.gettyimages.com",Custom Cart,"Seattle, Washington
+United States",$534.4M,133.2M,4K,#20,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Xfinity
+www.xfinity.com",Custom Cart,'-,$530.4M,132.2M,76K,#21,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Verizon
+www.verizon.com",Custom Cart,"New Jersey
+United States",$532.4M,132.7M,138K,#22,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Domino's
+www.dominos.com",Custom Cart,'-,$532.4M,132.7M,35K,#23,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"GoodRx
+www.goodrx.com",Custom Cart,"Santa Monica, California
+United States",$502.7M,125.3M,1K,#24,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"AT&T Official Site
+www.att.com",Custom Cart,"Dallas, Texas
+United States",$476.4M,118.7M,255K,#25,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Just a moment...
+www.doordash.com",Custom Cart,"San Francisco, California
+United States",$477.5M,119.0M,28K,#26,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Ticketmaster
+www.ticketmaster.com",Custom Cart,"Los Angeles, California
+United States",$452.2M,112.7M,5K,#27,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Weather Underground
+www.wunderground.com",Custom Cart,'-,$456.7M,113.8M,'-,#28,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Samsung US
+www.samsung.com",Custom Cart,"Ridgefield Park, New Jersey
+United States",$415.7M,103.6M,106K,#29,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"www.aa.com
+www.aa.com",Custom Cart,'-,$430.2M,107.2M,73K,#30,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Apartments.com
+www.apartments.com",Custom Cart,"California
+United States",$439.1M,109.4M,'-,#31,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"DICK'S Sporting Goods
+www.dickssportinggoods.com",Custom Cart,"Coraopolis, Pennsylvania
+United States",$457.8M,114.1M,21K,#32,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Flipkart
+www.flipkart.com",Custom Cart,"Bengaluru, Karnataka
+India",$402.7M,100.4M,66K,#33,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Official LEGO® Shop US
+www.lego.com",Custom Cart,"Billund
+Denmark",$397.1M,99.0M,21K,#34,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Xbox
+www.xbox.com",Custom Cart,'-,$372.9M,93.0M,75,#35,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Toyota Official Site
+www.toyota.com",Custom Cart,'-,$399.5M,99.6M,18K,#36,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Delta Air Lines
+www.delta.com",Custom Cart,'-,$364.1M,90.8M,82K,#37,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Trendyol Group
+www.trendyol.com",Custom Cart,"İstanbul, İstanbul
+Turkey",$404.3M,100.8M,9K,#38,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Auto Parts at AutoZone
+www.autozone.com",Custom Cart,"Memphis, Tennessee
+United States",$420.2M,104.7M,23K,#39,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Chick
+www.chick-fil-a.com",Custom Cart,"'-
+United States",$363.6M,90.6M,11K,#40,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"www.adidas.com
+www.adidas.com",Custom Cart,'-,$365.7M,91.2M,74K,#41,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"IHG Hotels & Resorts®
+www.ihg.com",Custom Cart,"'-
+United States",$347.5M,86.6M,35K,#42,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Tesla
+www.tesla.com",Custom Cart,"Palo Alto, California
+United States",$336.0M,83.7M,81K,#43,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Airbnb
+www.airbnb.com",Custom Cart,"'-
+United States",$306.5M,76.4M,26K,#44,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Cinemark Theatres
+www.cinemark.com",Custom Cart,'-,$365.7M,91.2M,5K,#45,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Ulta Beauty
+www.ulta.com",Custom Cart,"'-
+Spain",$296.3M,73.9M,23K,#46,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"The Kitchn
+www.thekitchn.com",Magento,'-,$362.2M,90.3M,1,#47,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Harbor Freight
+www.harborfreight.com",Custom Cart,'-,$370.9M,92.5M,10K,#48,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Taco Bell®
+www.tacobell.com",Custom Cart,"'-
+United States",$288.1M,71.8M,20K,#49,,https://app.scrapercity.com/dashboard/ecommerce-database,1,{}
+,"Mercado Livre Brasil
+www.mercadolivre.com.br",Custom Cart,"São Paulo, State of São Paulo
+Brazil",$304.1M,75.8M,26K,#50,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Dollar Tree Stores
+www.dollartree.com",Oracle CX Commerce,'-,$299.9M,74.8M,18K,#51,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"www.eonline.com
+www.eonline.com",Custom Cart,'-,$304.2M,75.8M,'-,#52,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Michaels
+www.michaels.com",Custom Cart,"Irving, Texas
+United States",$298.9M,74.5M,9K,#53,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"www.nordstrom.com
+www.nordstrom.com",Custom Cart,"Seattle, Washington
+United States",$297.4M,74.1M,40K,#54,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Barnes & Noble®
+www.barnesandnoble.com",Oracle Commerce,"New York, New York
+United States",$269.0M,67.1M,10K,#55,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"www.tractorsupply.com
+www.tractorsupply.com",Custom Cart,'-,$295.7M,73.7M,'-,#56,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"OnlyFans
+onlyfans.com",Custom Cart,'-,$528.5M,131.7M,1K,#57,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Pizza Hut
+www.pizzahut.com",Custom Cart,"'-
+United States",$283.2M,70.6M,18K,#58,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Publix
+www.publix.com",Custom Cart,"Lakeland, Florida
+United States",$290.3M,72.4M,49K,#59,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"LOUIS VUITTON
+www.louisvuitton.com",Custom Cart,'-,$271.6M,67.7M,25K,#60,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Hobby Lobby
+www.hobbylobby.com",Custom Cart,"Oklahoma City, Oklahoma
+United States",$297.3M,74.1M,9K,#61,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Allegro
+allegro.pl",Custom Cart,"'-
+Poland",$243.1M,60.6M,5K,#62,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Walmart tienda en línea
+www.walmart.com.mx",Custom Cart,"'-
+Mexico",$358.7M,89.4M,312K,#63,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"ALDI Grocery Stores
+www.aldi.us",Custom Cart,"Batavia, Illinois
+United States",$284.1M,70.8M,12K,#64,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Sephora
+www.sephora.com",Custom Cart,"'-
+United States",$245.3M,61.1M,35K,#65,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"JCPenney
+www.jcpenney.com",Custom Cart,'-,$235.2M,58.6M,25K,#66,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Attention Required! | Cloudflare
+www.gamestop.com",Custom Cart,"Grapevine, Texas
+United States",$226.5M,56.5M,9K,#67,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"ZARA USA
+www.zara.com",Custom Cart,'-,$246.0M,61.3M,14K,#68,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Peacock
+www.peacocktv.com",Custom Cart,"New York, New York
+United States",$229.4M,57.2M,1K,#69,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Lenovo US
+www.lenovo.com",Custom Cart,"Beijing, Beijing
+China",$211.0M,52.6M,45K,#70,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"at Menards®
+www.menards.com",Custom Cart,"Eau Claire, Wisconsin
+United States",$251.2M,62.6M,12K,#71,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"HP
+www.hp.com",HCL Commerce,"Palo Alto, California
+United States",$205.5M,51.2M,51K,#72,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Dollar General
+www.dollargeneral.com",Custom Cart,"Goodlettsville, Tennessee
+United States",$218.1M,54.4M,33K,#73,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Haul
+www.uhaul.com",Custom Cart,"Phoenix, Arizona
+United States",$226.1M,56.4M,3K,#74,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Subway Order
+www.subway.com",Custom Cart,"'-
+Canada",$216.0M,53.8M,10,#75,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Wayfair.com
+www.wayfair.com",Custom Cart,"Boston, Massachusetts
+United States",$215.0M,53.6M,12K,#76,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Quest Diagnostics
+www.questdiagnostics.com",Custom Cart,"'-
+United States",$200.5M,50.0M,'-,#77,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Vecteezy
+www.vecteezy.com",Custom Cart,'-,$205.7M,51.3M,87,#78,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"shopee.co.id
+shopee.co.id",Custom Cart,"'-
+Indonesia",$202.3M,50.4M,50K,#79,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"The Wendy's Company
+www.wendys.com",Custom Cart,'-,$193.8M,48.3M,30K,#80,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Dell Canada
+www.dell.com",Custom Cart,"'-
+Canada",$173.0M,43.1M,57K,#81,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Temu
+www.temu.com",Custom Cart,"Boston, Massachusetts
+United States",$193.0M,48.1M,2K,#82,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"O'Reilly Auto Parts
+www.oreillyauto.com",Custom Cart,"'-
+United States",$256.0M,63.8M,12K,#83,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Meta
+www.meta.com",Custom Cart,'-,$159.7M,39.8M,1,#84,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Dunkin'®
+www.dunkindonuts.com",Custom Cart,"Canton, Massachusetts
+United States",$187.4M,46.7M,13K,#85,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Victoria's Secret
+www.victoriassecret.com",Custom Cart,"'-
+United States",$186.8M,46.6M,20K,#86,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Roku
+www.roku.com",Custom Cart,"'-
+United States",$192.7M,48.0M,'-,#87,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"NVIDIA
+www.nvidia.com",Custom Cart,"Santa Clara, California
+United States",$160.1M,39.9M,37K,#88,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Chewy
+www.chewy.com",Custom Cart,"Dania Beach, Florida
+United States",$184.2M,45.9M,10K,#89,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"www.nordstromrack.com
+www.nordstromrack.com",Custom Cart,'-,$185.6M,46.3M,'-,#90,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Seeking Alpha
+seekingalpha.com",Custom Cart,"New York, New York
+United States",$148.9M,37.1M,502,#91,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"KAYAK
+www.kayak.com",Custom Cart,"Stamford, Connecticut
+United States",$166.6M,41.5M,1K,#92,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"www.premierleague.com
+www.premierleague.com",Custom Cart,'-,$157.1M,39.2M,'-,#93,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Panera Bread
+www.panerabread.com",Custom Cart,"St. Louis, Missouri
+United States",$177.8M,44.3M,22K,#94,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"StockX
+stockx.com",Custom Cart,"Detroit, Michigan
+United States",$133.6M,33.3M,1K,#95,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Discount Tire
+www.discounttire.com",Custom Cart,"Scottsdale, Arizona
+United States",$175.3M,43.7M,4K,#96,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"New Balance
+www.newbalance.com",Custom Cart,"Boston, Massachusetts
+United States",$219.1M,54.6M,8K,#97,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"National Day Calendar
+www.nationaldaycalendar.com",Custom Cart,"Mandan, North Dakota
+United States",$129.8M,32.4M,16,#98,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"Crumbl Cookies
+crumblcookies.com",Custom Cart,"Utah
+United States",$129.7M,32.3M,3K,#99,,https://app.scrapercity.com/dashboard/ecommerce-database,2,{}
+,"""
+https://lizaydress.com/",1912,"#tesettürgiyim, ""
+#tesettürelbise",'-,'-,'-,#99,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"www.ae.com
+www.ae.com",Custom Cart,"'-
+United States",$193.5M,48.2M,12K,#100,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"TCGplayer
+www.tcgplayer.com",Custom Cart,'-,$199.7M,49.8M,'-,#101,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"CouponFollow
+couponfollow.com",Custom Cart,"Yorktown Heights, New York
+United States",$131.4M,32.7M,81,#102,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Chili’s Grill and Bar
+www.chilis.com",Custom Cart,"Dallas, Texas
+United States",$165.9M,41.3M,13,#103,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"REI
+www.rei.com",Custom Cart,"Seattle, Washington
+United States",$144.1M,35.9M,9K,#104,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"UNIQLO CA
+www.uniqlo.com",Custom Cart,"New York, New York
+United States",$167.9M,41.9M,11K,#105,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"www.choicehotels.com
+www.choicehotels.com",Custom Cart,'-,$169.2M,42.2M,'-,#106,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Consumer Reports
+www.consumerreports.org",Custom Cart,"New York, New York
+United States",$113.2M,28.2M,835,#107,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Garmin
+www.garmin.com",Custom Cart,"Kansas City, Missouri
+United States",$109.1M,27.2M,11K,#108,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"IndiaMART
+www.indiamart.com",Custom Cart,"Noida, Uttar Pradesh
+India",$117.5M,29.3M,18K,#109,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"PetSmart
+www.petsmart.com",Custom Cart,"Phoenix, Arizona
+United States",$180.8M,45.1M,19K,#110,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Coach
+www.coach.com",Custom Cart,"New York, New York
+United States",$174.2M,43.4M,9K,#111,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Amazon.ca
+www.amazon.ca",Custom Cart,"'-
+Canada",$106.6M,26.6M,905K,#112,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Staples® Official Online Store
+www.staples.com",Custom Cart,"Framingham, Massachusetts
+United States",$164.3M,40.9M,24K,#113,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"CHANEL
+www.chanel.com",SAP Commerce Cloud,"'-
+United States",$130.0M,32.4M,29K,#114,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"www.westernunion.com
+www.westernunion.com",Custom Cart,"Denver, Colorado
+United States",$145.7M,36.3M,'-,#115,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"VCA Animal Hospitals
+vcahospitals.com",Custom Cart,'-,$97.2M,24.2M,69,#116,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"HEB.com
+www.heb.com",Custom Cart,"San Antonio, Texas
+United States",$125.2M,31.2M,31K,#117,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Sherwin
+www.sherwin-williams.com",Custom Cart,'-,$137.0M,34.2M,49K,#118,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Petco
+www.petco.com",HCL Commerce,"San Diego, California
+United States",$142.8M,35.6M,11K,#119,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Eater
+www.eater.com",Custom Cart,'-,$102.6M,25.6M,120,#120,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Ace Hardware
+www.acehardware.com",Custom Cart,"'-
+United States",$123.0M,30.7M,6K,#121,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Client Challenge
+www.abercrombie.com",Custom Cart,'-,$126.3M,31.5M,9K,#122,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"www.leboncoin.fr
+www.leboncoin.fr",Custom Cart,"'-
+France",$123.3M,30.7M,'-,#123,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Panda Express
+www.pandaexpress.com",Custom Cart,"Rosemead, California
+United States",$136.0M,33.9M,12,#124,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Safeway
+www.safeway.com",Custom Cart,"Boise, Idaho
+United States",$144.7M,36.1M,2K,#125,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Stocktwits
+www.stocktwits.com",Custom Cart,"New York, New York
+United States",$88.1M,22.0M,106,#126,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"RetailMeNot
+www.retailmenot.com",Custom Cart,"'-
+United States",$115.3M,28.7M,63,#127,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Frontier Airlines
+www.flyfrontier.com",Custom Cart,"Denver, Colorado
+United States",$118.2M,29.5M,'-,#128,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"LG USA
+www.lg.com",Custom Cart,"Englewood Cliffs, New Jersey
+United States",$105.8M,26.4M,46K,#129,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"BMW USA
+www.bmwusa.com",Custom Cart,"Westwood, New Jersey
+United States",$129.9M,32.4M,'-,#130,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Bath & Body Works
+www.bathandbodyworks.com",Custom Cart,"'-
+United States",$175.2M,43.7M,14K,#131,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Whitepages®
+www.whitepages.com",Custom Cart,"Seattle, Washington
+United States",$87.7M,21.9M,94,#132,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"QVC
+www.qvc.com",Shopify,"West Chester, Pennsylvania
+United States",$107.0M,26.7M,7K,#133,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Meijer
+www.meijer.com",Custom Cart,'-,$101.6M,25.3M,19K,#134,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Space.com
+www.space.com",Custom Cart,"New York, New York
+United States",$84.6M,21.1M,21,#135,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Office Depot OfficeMax
+www.officedepot.com",Custom Cart,"Boca Raton, Florida
+United States",$114.8M,28.6M,19K,#136,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Z Animals
+a-z-animals.com",Custom Cart,"'-
+United States",$76.4M,19.0M,'-,#137,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Palmetto State Armory
+palmettostatearmory.com",Magento,"Columbia, South Carolina
+United States",$80.3M,20.0M,390,#138,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Carvana
+www.carvana.com",Custom Cart,"'-
+United States",$105.0M,26.2M,'-,#139,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Shutterfly
+www.shutterfly.com",Custom Cart,"Redwood City, California
+United States",$95.6M,23.8M,4,#140,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"www.cbs.com
+www.cbs.com",Custom Cart,'-,$78.3M,19.5M,'-,#141,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Audible
+www.audible.com",Custom Cart,"Newark, New Jersey
+United States",$72.2M,18.0M,4K,#142,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Try Hard Guides
+tryhardguides.com",Custom Cart,"'-
+United States",$91.7M,22.9M,'-,#143,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Sony Group Portal
+www.sony.com",Custom Cart,"New York, New York
+United States",$75.8M,18.9M,21K,#144,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Redbubble
+www.redbubble.com",Custom Cart,"San Francisco, California
+United States",$94.3M,23.5M,1K,#145,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"ASICS
+www.asics.com",Salesforce Commerce Cloud,"'-
+United States",$112.2M,28.0M,1K,#146,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Patagonia
+www.patagonia.com",Salesforce Commerce Cloud,"Ventura, California
+United States",$75.6M,18.8M,3K,#147,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}
+,"Decider
+decider.com",Custom Cart,"'-
+United States",$68.9M,17.2M,'-,#148,,https://app.scrapercity.com/dashboard/ecommerce-database,3,{}

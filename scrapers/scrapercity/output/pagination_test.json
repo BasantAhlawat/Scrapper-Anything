@@ -1,0 +1,2406 @@
+{
+  "status": "partial_page_limit",
+  "count": 150,
+  "records": [
+    {
+      "values": {
+        "column_1": "",
+        "Store": "€\n0",
+        "Platform": "-21%",
+        "Location": "und, €\nE-Mountainbikes",
+        "Revenue/mo": "-",
+        "Visits/mo": "-",
+        "Employees": "-",
+        "Rank": "#0",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Amazon\nwww.amazon.com",
+        "Platform": "Custom Cart",
+        "Location": "Seattle, Washington\nUnited States",
+        "Revenue/mo": "$12.8B",
+        "Visits/mo": "3181.1M",
+        "Employees": "905K",
+        "Rank": "#1",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Apple\nwww.apple.com",
+        "Platform": "Custom Cart",
+        "Location": "Cupertino, California\nUnited States",
+        "Revenue/mo": "$4.8B",
+        "Visits/mo": "1201.4M",
+        "Employees": "263K",
+        "Rank": "#2",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Walmart\nwww.walmart.com",
+        "Platform": "Custom Cart",
+        "Location": "Bentonville, Arkansas\nUnited States",
+        "Revenue/mo": "$2.5B",
+        "Visits/mo": "620.4M",
+        "Employees": "312K",
+        "Rank": "#3",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "The Home Depot\nwww.homedepot.com",
+        "Platform": "Custom Cart",
+        "Location": "Atlanta, Georgia\nUnited States",
+        "Revenue/mo": "$2.3B",
+        "Visits/mo": "583.4M",
+        "Employees": "126K",
+        "Rank": "#4",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "eBay\nwww.ebay.com",
+        "Platform": "Custom Cart",
+        "Location": "San Jose, California\nUnited States",
+        "Revenue/mo": "$1.8B",
+        "Visits/mo": "446.1M",
+        "Employees": "22K",
+        "Rank": "#5",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Microsoft\nwww.microsoft.com",
+        "Platform": "Custom Cart",
+        "Location": "Redmond, Washington\nUnited States",
+        "Revenue/mo": "$2.2B",
+        "Visits/mo": "542.5M",
+        "Employees": "440K",
+        "Rank": "#6",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Target\nwww.target.com",
+        "Platform": "Custom Cart",
+        "Location": "Minneapolis, Minnesota\nUnited States",
+        "Revenue/mo": "$1.5B",
+        "Visits/mo": "379.1M",
+        "Employees": "167K",
+        "Rank": "#7",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Lowe’s Improvement\nwww.lowes.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$1.2B",
+        "Visits/mo": "297.2M",
+        "Employees": "121K",
+        "Rank": "#8",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "to Costco Wholesale\nwww.costco.com",
+        "Platform": "HCL Commerce",
+        "Location": "-",
+        "Revenue/mo": "$1.2B",
+        "Visits/mo": "286.9M",
+        "Employees": "68K",
+        "Rank": "#9",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Best Buy\nwww.bestbuy.com",
+        "Platform": "Custom Cart",
+        "Location": "Richfield, Minnesota\nUnited States",
+        "Revenue/mo": "$984.1M",
+        "Visits/mo": "245.3M",
+        "Employees": "60K",
+        "Rank": "#10",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Walgreens\nwww.walgreens.com",
+        "Platform": "Custom Cart",
+        "Location": "Deerfield, Illinois\nUnited States",
+        "Revenue/mo": "$941.4M",
+        "Visits/mo": "234.7M",
+        "Employees": "87K",
+        "Rank": "#11",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "CVS\nwww.cvs.com",
+        "Platform": "Custom Cart",
+        "Location": "Woonsocket, Rhode Island\nUnited States",
+        "Revenue/mo": "$904.1M",
+        "Visits/mo": "225.4M",
+        "Employees": "103K",
+        "Rank": "#12",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Expedia Travel\nwww.expedia.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$879.9M",
+        "Visits/mo": "219.4M",
+        "Employees": "82",
+        "Rank": "#13",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "IKEA\nwww.ikea.com",
+        "Platform": "Custom Cart",
+        "Location": "Delft, South Holland\nNetherlands",
+        "Revenue/mo": "$827.9M",
+        "Visits/mo": "206.4M",
+        "Employees": "106K",
+        "Rank": "#14",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Nike. Just Do It\nwww.nike.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nCanada",
+        "Revenue/mo": "$786.0M",
+        "Visits/mo": "195.9M",
+        "Employees": "74K",
+        "Rank": "#15",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Eight Sleep\nwww.eightsleep.com",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$782.6M",
+        "Visits/mo": "195.1M",
+        "Employees": "166",
+        "Rank": "#16",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "NHL.com\nwww.nhl.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nCanada",
+        "Revenue/mo": "$553.8M",
+        "Visits/mo": "138.0M",
+        "Employees": "2K",
+        "Rank": "#17",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "PlayStation® Official Site\nwww.playstation.com",
+        "Platform": "Custom Cart",
+        "Location": "San Mateo, California\nUnited States",
+        "Revenue/mo": "$540.5M",
+        "Visits/mo": "134.7M",
+        "Employees": "537",
+        "Rank": "#18",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Mobile® Official Site\nwww.t-mobile.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$539.5M",
+        "Visits/mo": "134.5M",
+        "Employees": "73K",
+        "Rank": "#19",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Getty Images\nwww.gettyimages.com",
+        "Platform": "Custom Cart",
+        "Location": "Seattle, Washington\nUnited States",
+        "Revenue/mo": "$534.4M",
+        "Visits/mo": "133.2M",
+        "Employees": "4K",
+        "Rank": "#20",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Xfinity\nwww.xfinity.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$530.4M",
+        "Visits/mo": "132.2M",
+        "Employees": "76K",
+        "Rank": "#21",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Verizon\nwww.verizon.com",
+        "Platform": "Custom Cart",
+        "Location": "New Jersey\nUnited States",
+        "Revenue/mo": "$532.4M",
+        "Visits/mo": "132.7M",
+        "Employees": "138K",
+        "Rank": "#22",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Domino's\nwww.dominos.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$532.4M",
+        "Visits/mo": "132.7M",
+        "Employees": "35K",
+        "Rank": "#23",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "GoodRx\nwww.goodrx.com",
+        "Platform": "Custom Cart",
+        "Location": "Santa Monica, California\nUnited States",
+        "Revenue/mo": "$502.7M",
+        "Visits/mo": "125.3M",
+        "Employees": "1K",
+        "Rank": "#24",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "AT&T Official Site\nwww.att.com",
+        "Platform": "Custom Cart",
+        "Location": "Dallas, Texas\nUnited States",
+        "Revenue/mo": "$476.4M",
+        "Visits/mo": "118.7M",
+        "Employees": "255K",
+        "Rank": "#25",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Just a moment...\nwww.doordash.com",
+        "Platform": "Custom Cart",
+        "Location": "San Francisco, California\nUnited States",
+        "Revenue/mo": "$477.5M",
+        "Visits/mo": "119.0M",
+        "Employees": "28K",
+        "Rank": "#26",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Ticketmaster\nwww.ticketmaster.com",
+        "Platform": "Custom Cart",
+        "Location": "Los Angeles, California\nUnited States",
+        "Revenue/mo": "$452.2M",
+        "Visits/mo": "112.7M",
+        "Employees": "5K",
+        "Rank": "#27",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Weather Underground\nwww.wunderground.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$456.7M",
+        "Visits/mo": "113.8M",
+        "Employees": "-",
+        "Rank": "#28",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Samsung US\nwww.samsung.com",
+        "Platform": "Custom Cart",
+        "Location": "Ridgefield Park, New Jersey\nUnited States",
+        "Revenue/mo": "$415.7M",
+        "Visits/mo": "103.6M",
+        "Employees": "106K",
+        "Rank": "#29",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.aa.com\nwww.aa.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$430.2M",
+        "Visits/mo": "107.2M",
+        "Employees": "73K",
+        "Rank": "#30",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Apartments.com\nwww.apartments.com",
+        "Platform": "Custom Cart",
+        "Location": "California\nUnited States",
+        "Revenue/mo": "$439.1M",
+        "Visits/mo": "109.4M",
+        "Employees": "-",
+        "Rank": "#31",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "DICK'S Sporting Goods\nwww.dickssportinggoods.com",
+        "Platform": "Custom Cart",
+        "Location": "Coraopolis, Pennsylvania\nUnited States",
+        "Revenue/mo": "$457.8M",
+        "Visits/mo": "114.1M",
+        "Employees": "21K",
+        "Rank": "#32",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Flipkart\nwww.flipkart.com",
+        "Platform": "Custom Cart",
+        "Location": "Bengaluru, Karnataka\nIndia",
+        "Revenue/mo": "$402.7M",
+        "Visits/mo": "100.4M",
+        "Employees": "66K",
+        "Rank": "#33",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Official LEGO® Shop US\nwww.lego.com",
+        "Platform": "Custom Cart",
+        "Location": "Billund\nDenmark",
+        "Revenue/mo": "$397.1M",
+        "Visits/mo": "99.0M",
+        "Employees": "21K",
+        "Rank": "#34",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Xbox\nwww.xbox.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$372.9M",
+        "Visits/mo": "93.0M",
+        "Employees": "75",
+        "Rank": "#35",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Toyota Official Site\nwww.toyota.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$399.5M",
+        "Visits/mo": "99.6M",
+        "Employees": "18K",
+        "Rank": "#36",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Delta Air Lines\nwww.delta.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$364.1M",
+        "Visits/mo": "90.8M",
+        "Employees": "82K",
+        "Rank": "#37",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Trendyol Group\nwww.trendyol.com",
+        "Platform": "Custom Cart",
+        "Location": "İstanbul, İstanbul\nTurkey",
+        "Revenue/mo": "$404.3M",
+        "Visits/mo": "100.8M",
+        "Employees": "9K",
+        "Rank": "#38",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Auto Parts at AutoZone\nwww.autozone.com",
+        "Platform": "Custom Cart",
+        "Location": "Memphis, Tennessee\nUnited States",
+        "Revenue/mo": "$420.2M",
+        "Visits/mo": "104.7M",
+        "Employees": "23K",
+        "Rank": "#39",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Chick\nwww.chick-fil-a.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$363.6M",
+        "Visits/mo": "90.6M",
+        "Employees": "11K",
+        "Rank": "#40",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.adidas.com\nwww.adidas.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$365.7M",
+        "Visits/mo": "91.2M",
+        "Employees": "74K",
+        "Rank": "#41",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "IHG Hotels & Resorts®\nwww.ihg.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$347.5M",
+        "Visits/mo": "86.6M",
+        "Employees": "35K",
+        "Rank": "#42",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Tesla\nwww.tesla.com",
+        "Platform": "Custom Cart",
+        "Location": "Palo Alto, California\nUnited States",
+        "Revenue/mo": "$336.0M",
+        "Visits/mo": "83.7M",
+        "Employees": "81K",
+        "Rank": "#43",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Airbnb\nwww.airbnb.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$306.5M",
+        "Visits/mo": "76.4M",
+        "Employees": "26K",
+        "Rank": "#44",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Cinemark Theatres\nwww.cinemark.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$365.7M",
+        "Visits/mo": "91.2M",
+        "Employees": "5K",
+        "Rank": "#45",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Ulta Beauty\nwww.ulta.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nSpain",
+        "Revenue/mo": "$296.3M",
+        "Visits/mo": "73.9M",
+        "Employees": "23K",
+        "Rank": "#46",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "The Kitchn\nwww.thekitchn.com",
+        "Platform": "Magento",
+        "Location": "-",
+        "Revenue/mo": "$362.2M",
+        "Visits/mo": "90.3M",
+        "Employees": "1",
+        "Rank": "#47",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Harbor Freight\nwww.harborfreight.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$370.9M",
+        "Visits/mo": "92.5M",
+        "Employees": "10K",
+        "Rank": "#48",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Taco Bell®\nwww.tacobell.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$288.1M",
+        "Visits/mo": "71.8M",
+        "Employees": "20K",
+        "Rank": "#49",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 1
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Mercado Livre Brasil\nwww.mercadolivre.com.br",
+        "Platform": "Custom Cart",
+        "Location": "São Paulo, State of São Paulo\nBrazil",
+        "Revenue/mo": "$304.1M",
+        "Visits/mo": "75.8M",
+        "Employees": "26K",
+        "Rank": "#50",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Dollar Tree Stores\nwww.dollartree.com",
+        "Platform": "Oracle CX Commerce",
+        "Location": "-",
+        "Revenue/mo": "$299.9M",
+        "Visits/mo": "74.8M",
+        "Employees": "18K",
+        "Rank": "#51",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.eonline.com\nwww.eonline.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$304.2M",
+        "Visits/mo": "75.8M",
+        "Employees": "-",
+        "Rank": "#52",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Michaels\nwww.michaels.com",
+        "Platform": "Custom Cart",
+        "Location": "Irving, Texas\nUnited States",
+        "Revenue/mo": "$298.9M",
+        "Visits/mo": "74.5M",
+        "Employees": "9K",
+        "Rank": "#53",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.nordstrom.com\nwww.nordstrom.com",
+        "Platform": "Custom Cart",
+        "Location": "Seattle, Washington\nUnited States",
+        "Revenue/mo": "$297.4M",
+        "Visits/mo": "74.1M",
+        "Employees": "40K",
+        "Rank": "#54",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Barnes & Noble®\nwww.barnesandnoble.com",
+        "Platform": "Oracle Commerce",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$269.0M",
+        "Visits/mo": "67.1M",
+        "Employees": "10K",
+        "Rank": "#55",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.tractorsupply.com\nwww.tractorsupply.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$295.7M",
+        "Visits/mo": "73.7M",
+        "Employees": "-",
+        "Rank": "#56",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "OnlyFans\nonlyfans.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$528.5M",
+        "Visits/mo": "131.7M",
+        "Employees": "1K",
+        "Rank": "#57",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Pizza Hut\nwww.pizzahut.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$283.2M",
+        "Visits/mo": "70.6M",
+        "Employees": "18K",
+        "Rank": "#58",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Publix\nwww.publix.com",
+        "Platform": "Custom Cart",
+        "Location": "Lakeland, Florida\nUnited States",
+        "Revenue/mo": "$290.3M",
+        "Visits/mo": "72.4M",
+        "Employees": "49K",
+        "Rank": "#59",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "LOUIS VUITTON\nwww.louisvuitton.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$271.6M",
+        "Visits/mo": "67.7M",
+        "Employees": "25K",
+        "Rank": "#60",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Hobby Lobby\nwww.hobbylobby.com",
+        "Platform": "Custom Cart",
+        "Location": "Oklahoma City, Oklahoma\nUnited States",
+        "Revenue/mo": "$297.3M",
+        "Visits/mo": "74.1M",
+        "Employees": "9K",
+        "Rank": "#61",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Allegro\nallegro.pl",
+        "Platform": "Custom Cart",
+        "Location": "-\nPoland",
+        "Revenue/mo": "$243.1M",
+        "Visits/mo": "60.6M",
+        "Employees": "5K",
+        "Rank": "#62",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Walmart tienda en línea\nwww.walmart.com.mx",
+        "Platform": "Custom Cart",
+        "Location": "-\nMexico",
+        "Revenue/mo": "$358.7M",
+        "Visits/mo": "89.4M",
+        "Employees": "312K",
+        "Rank": "#63",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "ALDI Grocery Stores\nwww.aldi.us",
+        "Platform": "Custom Cart",
+        "Location": "Batavia, Illinois\nUnited States",
+        "Revenue/mo": "$284.1M",
+        "Visits/mo": "70.8M",
+        "Employees": "12K",
+        "Rank": "#64",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Sephora\nwww.sephora.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$245.3M",
+        "Visits/mo": "61.1M",
+        "Employees": "35K",
+        "Rank": "#65",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "JCPenney\nwww.jcpenney.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$235.2M",
+        "Visits/mo": "58.6M",
+        "Employees": "25K",
+        "Rank": "#66",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Attention Required! | Cloudflare\nwww.gamestop.com",
+        "Platform": "Custom Cart",
+        "Location": "Grapevine, Texas\nUnited States",
+        "Revenue/mo": "$226.5M",
+        "Visits/mo": "56.5M",
+        "Employees": "9K",
+        "Rank": "#67",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "ZARA USA\nwww.zara.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$246.0M",
+        "Visits/mo": "61.3M",
+        "Employees": "14K",
+        "Rank": "#68",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Peacock\nwww.peacocktv.com",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$229.4M",
+        "Visits/mo": "57.2M",
+        "Employees": "1K",
+        "Rank": "#69",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Lenovo US\nwww.lenovo.com",
+        "Platform": "Custom Cart",
+        "Location": "Beijing, Beijing\nChina",
+        "Revenue/mo": "$211.0M",
+        "Visits/mo": "52.6M",
+        "Employees": "45K",
+        "Rank": "#70",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "at Menards®\nwww.menards.com",
+        "Platform": "Custom Cart",
+        "Location": "Eau Claire, Wisconsin\nUnited States",
+        "Revenue/mo": "$251.2M",
+        "Visits/mo": "62.6M",
+        "Employees": "12K",
+        "Rank": "#71",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "HP\nwww.hp.com",
+        "Platform": "HCL Commerce",
+        "Location": "Palo Alto, California\nUnited States",
+        "Revenue/mo": "$205.5M",
+        "Visits/mo": "51.2M",
+        "Employees": "51K",
+        "Rank": "#72",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Dollar General\nwww.dollargeneral.com",
+        "Platform": "Custom Cart",
+        "Location": "Goodlettsville, Tennessee\nUnited States",
+        "Revenue/mo": "$218.1M",
+        "Visits/mo": "54.4M",
+        "Employees": "33K",
+        "Rank": "#73",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Haul\nwww.uhaul.com",
+        "Platform": "Custom Cart",
+        "Location": "Phoenix, Arizona\nUnited States",
+        "Revenue/mo": "$226.1M",
+        "Visits/mo": "56.4M",
+        "Employees": "3K",
+        "Rank": "#74",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Subway Order\nwww.subway.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nCanada",
+        "Revenue/mo": "$216.0M",
+        "Visits/mo": "53.8M",
+        "Employees": "10",
+        "Rank": "#75",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Wayfair.com\nwww.wayfair.com",
+        "Platform": "Custom Cart",
+        "Location": "Boston, Massachusetts\nUnited States",
+        "Revenue/mo": "$215.0M",
+        "Visits/mo": "53.6M",
+        "Employees": "12K",
+        "Rank": "#76",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Quest Diagnostics\nwww.questdiagnostics.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$200.5M",
+        "Visits/mo": "50.0M",
+        "Employees": "-",
+        "Rank": "#77",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Vecteezy\nwww.vecteezy.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$205.7M",
+        "Visits/mo": "51.3M",
+        "Employees": "87",
+        "Rank": "#78",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "shopee.co.id\nshopee.co.id",
+        "Platform": "Custom Cart",
+        "Location": "-\nIndonesia",
+        "Revenue/mo": "$202.3M",
+        "Visits/mo": "50.4M",
+        "Employees": "50K",
+        "Rank": "#79",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "The Wendy's Company\nwww.wendys.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$193.8M",
+        "Visits/mo": "48.3M",
+        "Employees": "30K",
+        "Rank": "#80",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Dell Canada\nwww.dell.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nCanada",
+        "Revenue/mo": "$173.0M",
+        "Visits/mo": "43.1M",
+        "Employees": "57K",
+        "Rank": "#81",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Temu\nwww.temu.com",
+        "Platform": "Custom Cart",
+        "Location": "Boston, Massachusetts\nUnited States",
+        "Revenue/mo": "$193.0M",
+        "Visits/mo": "48.1M",
+        "Employees": "2K",
+        "Rank": "#82",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "O'Reilly Auto Parts\nwww.oreillyauto.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$256.0M",
+        "Visits/mo": "63.8M",
+        "Employees": "12K",
+        "Rank": "#83",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Meta\nwww.meta.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$159.7M",
+        "Visits/mo": "39.8M",
+        "Employees": "1",
+        "Rank": "#84",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Dunkin'®\nwww.dunkindonuts.com",
+        "Platform": "Custom Cart",
+        "Location": "Canton, Massachusetts\nUnited States",
+        "Revenue/mo": "$187.4M",
+        "Visits/mo": "46.7M",
+        "Employees": "13K",
+        "Rank": "#85",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Victoria's Secret\nwww.victoriassecret.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$186.8M",
+        "Visits/mo": "46.6M",
+        "Employees": "20K",
+        "Rank": "#86",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Roku\nwww.roku.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$192.7M",
+        "Visits/mo": "48.0M",
+        "Employees": "-",
+        "Rank": "#87",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "NVIDIA\nwww.nvidia.com",
+        "Platform": "Custom Cart",
+        "Location": "Santa Clara, California\nUnited States",
+        "Revenue/mo": "$160.1M",
+        "Visits/mo": "39.9M",
+        "Employees": "37K",
+        "Rank": "#88",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Chewy\nwww.chewy.com",
+        "Platform": "Custom Cart",
+        "Location": "Dania Beach, Florida\nUnited States",
+        "Revenue/mo": "$184.2M",
+        "Visits/mo": "45.9M",
+        "Employees": "10K",
+        "Rank": "#89",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.nordstromrack.com\nwww.nordstromrack.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$185.6M",
+        "Visits/mo": "46.3M",
+        "Employees": "-",
+        "Rank": "#90",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Seeking Alpha\nseekingalpha.com",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$148.9M",
+        "Visits/mo": "37.1M",
+        "Employees": "502",
+        "Rank": "#91",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "KAYAK\nwww.kayak.com",
+        "Platform": "Custom Cart",
+        "Location": "Stamford, Connecticut\nUnited States",
+        "Revenue/mo": "$166.6M",
+        "Visits/mo": "41.5M",
+        "Employees": "1K",
+        "Rank": "#92",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.premierleague.com\nwww.premierleague.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$157.1M",
+        "Visits/mo": "39.2M",
+        "Employees": "-",
+        "Rank": "#93",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Panera Bread\nwww.panerabread.com",
+        "Platform": "Custom Cart",
+        "Location": "St. Louis, Missouri\nUnited States",
+        "Revenue/mo": "$177.8M",
+        "Visits/mo": "44.3M",
+        "Employees": "22K",
+        "Rank": "#94",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "StockX\nstockx.com",
+        "Platform": "Custom Cart",
+        "Location": "Detroit, Michigan\nUnited States",
+        "Revenue/mo": "$133.6M",
+        "Visits/mo": "33.3M",
+        "Employees": "1K",
+        "Rank": "#95",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Discount Tire\nwww.discounttire.com",
+        "Platform": "Custom Cart",
+        "Location": "Scottsdale, Arizona\nUnited States",
+        "Revenue/mo": "$175.3M",
+        "Visits/mo": "43.7M",
+        "Employees": "4K",
+        "Rank": "#96",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "New Balance\nwww.newbalance.com",
+        "Platform": "Custom Cart",
+        "Location": "Boston, Massachusetts\nUnited States",
+        "Revenue/mo": "$219.1M",
+        "Visits/mo": "54.6M",
+        "Employees": "8K",
+        "Rank": "#97",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "National Day Calendar\nwww.nationaldaycalendar.com",
+        "Platform": "Custom Cart",
+        "Location": "Mandan, North Dakota\nUnited States",
+        "Revenue/mo": "$129.8M",
+        "Visits/mo": "32.4M",
+        "Employees": "16",
+        "Rank": "#98",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Crumbl Cookies\ncrumblcookies.com",
+        "Platform": "Custom Cart",
+        "Location": "Utah\nUnited States",
+        "Revenue/mo": "$129.7M",
+        "Visits/mo": "32.3M",
+        "Employees": "3K",
+        "Rank": "#99",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 2
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "\"\nhttps://lizaydress.com/",
+        "Platform": "1912",
+        "Location": "#tesettürgiyim, \"\n#tesettürelbise",
+        "Revenue/mo": "-",
+        "Visits/mo": "-",
+        "Employees": "-",
+        "Rank": "#99",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.ae.com\nwww.ae.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$193.5M",
+        "Visits/mo": "48.2M",
+        "Employees": "12K",
+        "Rank": "#100",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "TCGplayer\nwww.tcgplayer.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$199.7M",
+        "Visits/mo": "49.8M",
+        "Employees": "-",
+        "Rank": "#101",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "CouponFollow\ncouponfollow.com",
+        "Platform": "Custom Cart",
+        "Location": "Yorktown Heights, New York\nUnited States",
+        "Revenue/mo": "$131.4M",
+        "Visits/mo": "32.7M",
+        "Employees": "81",
+        "Rank": "#102",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Chili’s Grill and Bar\nwww.chilis.com",
+        "Platform": "Custom Cart",
+        "Location": "Dallas, Texas\nUnited States",
+        "Revenue/mo": "$165.9M",
+        "Visits/mo": "41.3M",
+        "Employees": "13",
+        "Rank": "#103",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "REI\nwww.rei.com",
+        "Platform": "Custom Cart",
+        "Location": "Seattle, Washington\nUnited States",
+        "Revenue/mo": "$144.1M",
+        "Visits/mo": "35.9M",
+        "Employees": "9K",
+        "Rank": "#104",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "UNIQLO CA\nwww.uniqlo.com",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$167.9M",
+        "Visits/mo": "41.9M",
+        "Employees": "11K",
+        "Rank": "#105",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.choicehotels.com\nwww.choicehotels.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$169.2M",
+        "Visits/mo": "42.2M",
+        "Employees": "-",
+        "Rank": "#106",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Consumer Reports\nwww.consumerreports.org",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$113.2M",
+        "Visits/mo": "28.2M",
+        "Employees": "835",
+        "Rank": "#107",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Garmin\nwww.garmin.com",
+        "Platform": "Custom Cart",
+        "Location": "Kansas City, Missouri\nUnited States",
+        "Revenue/mo": "$109.1M",
+        "Visits/mo": "27.2M",
+        "Employees": "11K",
+        "Rank": "#108",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "IndiaMART\nwww.indiamart.com",
+        "Platform": "Custom Cart",
+        "Location": "Noida, Uttar Pradesh\nIndia",
+        "Revenue/mo": "$117.5M",
+        "Visits/mo": "29.3M",
+        "Employees": "18K",
+        "Rank": "#109",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "PetSmart\nwww.petsmart.com",
+        "Platform": "Custom Cart",
+        "Location": "Phoenix, Arizona\nUnited States",
+        "Revenue/mo": "$180.8M",
+        "Visits/mo": "45.1M",
+        "Employees": "19K",
+        "Rank": "#110",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Coach\nwww.coach.com",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$174.2M",
+        "Visits/mo": "43.4M",
+        "Employees": "9K",
+        "Rank": "#111",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Amazon.ca\nwww.amazon.ca",
+        "Platform": "Custom Cart",
+        "Location": "-\nCanada",
+        "Revenue/mo": "$106.6M",
+        "Visits/mo": "26.6M",
+        "Employees": "905K",
+        "Rank": "#112",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Staples® Official Online Store\nwww.staples.com",
+        "Platform": "Custom Cart",
+        "Location": "Framingham, Massachusetts\nUnited States",
+        "Revenue/mo": "$164.3M",
+        "Visits/mo": "40.9M",
+        "Employees": "24K",
+        "Rank": "#113",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "CHANEL\nwww.chanel.com",
+        "Platform": "SAP Commerce Cloud",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$130.0M",
+        "Visits/mo": "32.4M",
+        "Employees": "29K",
+        "Rank": "#114",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.westernunion.com\nwww.westernunion.com",
+        "Platform": "Custom Cart",
+        "Location": "Denver, Colorado\nUnited States",
+        "Revenue/mo": "$145.7M",
+        "Visits/mo": "36.3M",
+        "Employees": "-",
+        "Rank": "#115",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "VCA Animal Hospitals\nvcahospitals.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$97.2M",
+        "Visits/mo": "24.2M",
+        "Employees": "69",
+        "Rank": "#116",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "HEB.com\nwww.heb.com",
+        "Platform": "Custom Cart",
+        "Location": "San Antonio, Texas\nUnited States",
+        "Revenue/mo": "$125.2M",
+        "Visits/mo": "31.2M",
+        "Employees": "31K",
+        "Rank": "#117",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Sherwin\nwww.sherwin-williams.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$137.0M",
+        "Visits/mo": "34.2M",
+        "Employees": "49K",
+        "Rank": "#118",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Petco\nwww.petco.com",
+        "Platform": "HCL Commerce",
+        "Location": "San Diego, California\nUnited States",
+        "Revenue/mo": "$142.8M",
+        "Visits/mo": "35.6M",
+        "Employees": "11K",
+        "Rank": "#119",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Eater\nwww.eater.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$102.6M",
+        "Visits/mo": "25.6M",
+        "Employees": "120",
+        "Rank": "#120",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Ace Hardware\nwww.acehardware.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$123.0M",
+        "Visits/mo": "30.7M",
+        "Employees": "6K",
+        "Rank": "#121",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Client Challenge\nwww.abercrombie.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$126.3M",
+        "Visits/mo": "31.5M",
+        "Employees": "9K",
+        "Rank": "#122",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.leboncoin.fr\nwww.leboncoin.fr",
+        "Platform": "Custom Cart",
+        "Location": "-\nFrance",
+        "Revenue/mo": "$123.3M",
+        "Visits/mo": "30.7M",
+        "Employees": "-",
+        "Rank": "#123",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Panda Express\nwww.pandaexpress.com",
+        "Platform": "Custom Cart",
+        "Location": "Rosemead, California\nUnited States",
+        "Revenue/mo": "$136.0M",
+        "Visits/mo": "33.9M",
+        "Employees": "12",
+        "Rank": "#124",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Safeway\nwww.safeway.com",
+        "Platform": "Custom Cart",
+        "Location": "Boise, Idaho\nUnited States",
+        "Revenue/mo": "$144.7M",
+        "Visits/mo": "36.1M",
+        "Employees": "2K",
+        "Rank": "#125",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Stocktwits\nwww.stocktwits.com",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$88.1M",
+        "Visits/mo": "22.0M",
+        "Employees": "106",
+        "Rank": "#126",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "RetailMeNot\nwww.retailmenot.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$115.3M",
+        "Visits/mo": "28.7M",
+        "Employees": "63",
+        "Rank": "#127",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Frontier Airlines\nwww.flyfrontier.com",
+        "Platform": "Custom Cart",
+        "Location": "Denver, Colorado\nUnited States",
+        "Revenue/mo": "$118.2M",
+        "Visits/mo": "29.5M",
+        "Employees": "-",
+        "Rank": "#128",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "LG USA\nwww.lg.com",
+        "Platform": "Custom Cart",
+        "Location": "Englewood Cliffs, New Jersey\nUnited States",
+        "Revenue/mo": "$105.8M",
+        "Visits/mo": "26.4M",
+        "Employees": "46K",
+        "Rank": "#129",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "BMW USA\nwww.bmwusa.com",
+        "Platform": "Custom Cart",
+        "Location": "Westwood, New Jersey\nUnited States",
+        "Revenue/mo": "$129.9M",
+        "Visits/mo": "32.4M",
+        "Employees": "-",
+        "Rank": "#130",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Bath & Body Works\nwww.bathandbodyworks.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$175.2M",
+        "Visits/mo": "43.7M",
+        "Employees": "14K",
+        "Rank": "#131",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Whitepages®\nwww.whitepages.com",
+        "Platform": "Custom Cart",
+        "Location": "Seattle, Washington\nUnited States",
+        "Revenue/mo": "$87.7M",
+        "Visits/mo": "21.9M",
+        "Employees": "94",
+        "Rank": "#132",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "QVC\nwww.qvc.com",
+        "Platform": "Shopify",
+        "Location": "West Chester, Pennsylvania\nUnited States",
+        "Revenue/mo": "$107.0M",
+        "Visits/mo": "26.7M",
+        "Employees": "7K",
+        "Rank": "#133",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Meijer\nwww.meijer.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$101.6M",
+        "Visits/mo": "25.3M",
+        "Employees": "19K",
+        "Rank": "#134",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Space.com\nwww.space.com",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$84.6M",
+        "Visits/mo": "21.1M",
+        "Employees": "21",
+        "Rank": "#135",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Office Depot OfficeMax\nwww.officedepot.com",
+        "Platform": "Custom Cart",
+        "Location": "Boca Raton, Florida\nUnited States",
+        "Revenue/mo": "$114.8M",
+        "Visits/mo": "28.6M",
+        "Employees": "19K",
+        "Rank": "#136",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Z Animals\na-z-animals.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$76.4M",
+        "Visits/mo": "19.0M",
+        "Employees": "-",
+        "Rank": "#137",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Palmetto State Armory\npalmettostatearmory.com",
+        "Platform": "Magento",
+        "Location": "Columbia, South Carolina\nUnited States",
+        "Revenue/mo": "$80.3M",
+        "Visits/mo": "20.0M",
+        "Employees": "390",
+        "Rank": "#138",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Carvana\nwww.carvana.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$105.0M",
+        "Visits/mo": "26.2M",
+        "Employees": "-",
+        "Rank": "#139",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Shutterfly\nwww.shutterfly.com",
+        "Platform": "Custom Cart",
+        "Location": "Redwood City, California\nUnited States",
+        "Revenue/mo": "$95.6M",
+        "Visits/mo": "23.8M",
+        "Employees": "4",
+        "Rank": "#140",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "www.cbs.com\nwww.cbs.com",
+        "Platform": "Custom Cart",
+        "Location": "-",
+        "Revenue/mo": "$78.3M",
+        "Visits/mo": "19.5M",
+        "Employees": "-",
+        "Rank": "#141",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Audible\nwww.audible.com",
+        "Platform": "Custom Cart",
+        "Location": "Newark, New Jersey\nUnited States",
+        "Revenue/mo": "$72.2M",
+        "Visits/mo": "18.0M",
+        "Employees": "4K",
+        "Rank": "#142",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Try Hard Guides\ntryhardguides.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$91.7M",
+        "Visits/mo": "22.9M",
+        "Employees": "-",
+        "Rank": "#143",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Sony Group Portal\nwww.sony.com",
+        "Platform": "Custom Cart",
+        "Location": "New York, New York\nUnited States",
+        "Revenue/mo": "$75.8M",
+        "Visits/mo": "18.9M",
+        "Employees": "21K",
+        "Rank": "#144",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Redbubble\nwww.redbubble.com",
+        "Platform": "Custom Cart",
+        "Location": "San Francisco, California\nUnited States",
+        "Revenue/mo": "$94.3M",
+        "Visits/mo": "23.5M",
+        "Employees": "1K",
+        "Rank": "#145",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "ASICS\nwww.asics.com",
+        "Platform": "Salesforce Commerce Cloud",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$112.2M",
+        "Visits/mo": "28.0M",
+        "Employees": "1K",
+        "Rank": "#146",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Patagonia\nwww.patagonia.com",
+        "Platform": "Salesforce Commerce Cloud",
+        "Location": "Ventura, California\nUnited States",
+        "Revenue/mo": "$75.6M",
+        "Visits/mo": "18.8M",
+        "Employees": "3K",
+        "Rank": "#147",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    },
+    {
+      "values": {
+        "column_1": "",
+        "Store": "Decider\ndecider.com",
+        "Platform": "Custom Cart",
+        "Location": "-\nUnited States",
+        "Revenue/mo": "$68.9M",
+        "Visits/mo": "17.2M",
+        "Employees": "-",
+        "Rank": "#148",
+        "Contact": ""
+      },
+      "links": {},
+      "source_url": "https://app.scrapercity.com/dashboard/ecommerce-database",
+      "page": 3
+    }
+  ]
+}
